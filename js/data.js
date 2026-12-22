@@ -16,7 +16,17 @@ job|dt|dʒɑːb|công việc|mở miệng rộng, giữ b cuối||She has a good
 hobby|dt|ˈhɑːbi|sở thích|nhấn âm đầu|HOB·by|My hobby is playing pool.|Sở thích của tôi là chơi bi-a.
 live|đt|lɪv|sống|âm ngắn, khác leave||I live in Taiwan now.|Bây giờ tôi sống ở Đài Loan.
 speak|đt|spiːk|nói|kéo dài iː||Do you speak English?|Bạn có nói tiếng Anh không?
-friendly|tt|ˈfrendli|thân thiện|đọc liền fr|FRIEND·ly|My teacher is very friendly.|Giáo viên của tôi rất thân thiện.`,
+friendly|tt|ˈfrendli|thân thiện|đọc liền fr|FRIEND·ly|My teacher is very friendly.|Giáo viên của tôi rất thân thiện.
+first name|dt|ˈfɜːrst neɪm|tên riêng|đọc đủ st trước n|FIRST·name|My first name is Nam.|Tên riêng của tôi là Nam.
+last name|dt|ˈlæst neɪm|họ|æ mở rộng|LAST·name|How do you spell your last name?|Họ của bạn đánh vần thế nào?
+birthday|dt|ˈbɜːrθdeɪ|sinh nhật|th không rung, lưỡi giữa răng|BIRTH·day|My birthday is in June.|Sinh nhật tôi vào tháng Sáu.
+address|dt|ˈædres|địa chỉ|cũng có người nhấn âm hai|AD·dress|Please write your address here.|Hãy viết địa chỉ của bạn ở đây.
+phone number|dt|ˈfoʊn nʌmbər|số điện thoại|nhấn vào phone|PHONE·num·ber|What's your phone number?|Số điện thoại của bạn là gì?
+language|dt|ˈlæŋɡwɪdʒ|ngôn ngữ|gu đọc là ɡw|LAN·guage|I speak three languages.|Tôi nói được ba ngôn ngữ.
+introduce|đt|ˌɪntrəˈduːs|giới thiệu|nhấn âm ba|in·tro·DUCE|Let me introduce myself.|Để tôi tự giới thiệu.
+single|tt|ˈsɪŋɡl|độc thân|ng rồi bật nhẹ ɡ|SIN·gle|He is still single.|Anh ấy vẫn độc thân.
+shy|tt|ʃaɪ|nhút nhát|bắt đầu bằng ʃ||I'm a little shy.|Tôi hơi nhút nhát.
+favorite|tt|ˈfeɪvərɪt|yêu thích nhất|nói nhanh còn 2 âm tiết|FA·vor·ite|What's your favorite sport?|Môn thể thao bạn thích nhất là gì?`,
 gram:`S + am/is/are + danh từ, tính từ|Khi nói ai là gì, thế nào, đến từ đâu.|I am a student.|Tôi là sinh viên.
 S + V(s/es)|Khi nói thói quen hoặc sự thật. He, she, it thì động từ thêm s hoặc es.|She lives in Taiwan.|Cô ấy sống ở Đài Loan.
 S + do/does + not + V|Khi phủ định một thói quen hoặc sự thật. Động từ trở về nguyên mẫu.|He does not work here.|Anh ấy không làm ở đây.
@@ -52,7 +62,17 @@ son|dt|sʌn|con trai|đọc giống hệt sun||Their son is five years old.|Con 
 daughter|dt|ˈdɔːtər|con gái|gh câm, t nhẹ gần như d|DAUGH·ter|He has two daughters.|Ông ấy có hai con gái.
 cousin|dt|ˈkʌzn|anh chị em họ|s đọc là z|COUS·in|My cousin works in Taipei.|Anh họ tôi làm ở Đài Bắc.
 relative|dt|ˈrelətɪv|họ hàng|nhấn âm đầu|REL·a·tive|We visit our relatives at Tet.|Chúng tôi thăm họ hàng dịp Tết.
-married|tt|ˈmerid|đã kết hôn|có d ở cuối|MAR·ried|My sister is married.|Chị tôi đã kết hôn.`,
+married|tt|ˈmerid|đã kết hôn|có d ở cuối|MAR·ried|My sister is married.|Chị tôi đã kết hôn.
+husband|dt|ˈhʌzbənd|chồng|s đọc là z|HUS·band|Her husband is an engineer.|Chồng cô ấy là kỹ sư.
+wife|dt|waɪf|vợ|giữ f cuối||His wife is from Taiwan.|Vợ anh ấy là người Đài Loan.
+children|dt|ˈtʃɪldrən|con cái, trẻ em|số nhiều của child|CHIL·dren|They have two children.|Họ có hai người con.
+baby|dt|ˈbeɪbi|em bé|nhấn âm đầu|BA·by|The baby is sleeping.|Em bé đang ngủ.
+grandmother|dt|ˈɡrænmʌðər|bà|chữ d thường không đọc|GRAND·moth·er|My grandmother cooks very well.|Bà tôi nấu ăn rất ngon.
+grandfather|dt|ˈɡrænfɑːðər|ông|chữ d thường không đọc|GRAND·fa·ther|My grandfather is eighty years old.|Ông tôi tám mươi tuổi.
+uncle|dt|ˈʌŋkl|chú, bác, cậu|âm đầu là ʌ|UN·cle|My uncle lives in Hanoi.|Chú tôi sống ở Hà Nội.
+aunt|dt|ænt|cô, dì, bác gái|người Mỹ thường đọc giống ant||My aunt has a small shop.|Dì tôi có một cửa hàng nhỏ.
+nephew|dt|ˈnefjuː|cháu trai của cô, chú|ph đọc là f|NEPH·ew|My nephew likes cars.|Cháu trai tôi thích ô tô.
+love|đt|lʌv|yêu thương|giữ v cuối||I love my family.|Tôi yêu gia đình mình.`,
 gram:`I/you/we/they + have; he/she/it + has|Khi nói mình có người thân, đồ vật.|She has two brothers.|Cô ấy có hai anh em trai.
 don't/doesn't + have|Khi nói không có. Luôn dùng have sau doesn't.|He doesn't have a sister.|Anh ấy không có chị em gái.
 danh từ + 's|Khi nói vật hay người thuộc về một người.|my mother's name|tên của mẹ tôi
@@ -88,7 +108,17 @@ always|trt|ˈɔːlweɪz|luôn luôn|kết thúc bằng z|AL·ways|I always drink
 usually|trt|ˈjuːʒuəli|thường xuyên|s đọc là ʒ|U·su·al·ly|We usually eat dinner together.|Chúng tôi thường ăn tối cùng nhau.
 sometimes|trt|ˈsʌmtaɪmz|thỉnh thoảng|nhấn âm đầu|SOME·times|I sometimes work on Saturday.|Thỉnh thoảng tôi làm thứ Bảy.
 never|trt|ˈnevər|không bao giờ|có r ở cuối|NEV·er|He never drinks coffee.|Anh ấy không bao giờ uống cà phê.
-night shift|dt|ˈnaɪt ʃɪft|ca đêm|đọc đủ ft|NIGHT·shift|My brother works the night shift.|Anh trai tôi làm ca đêm.`,
+night shift|dt|ˈnaɪt ʃɪft|ca đêm|đọc đủ ft|NIGHT·shift|My brother works the night shift.|Anh trai tôi làm ca đêm.
+get dressed|đt|ɡet ˈdrest|mặc quần áo|ed đọc là t|get·DRESSED|I get dressed after breakfast.|Tôi mặc quần áo sau bữa sáng.
+brush|đt|brʌʃ|chải, đánh răng|kết thúc bằng ʃ||I brush my teeth twice a day.|Tôi đánh răng hai lần một ngày.
+lunch|dt|lʌntʃ|bữa trưa|giữ tʃ cuối||We have lunch at twelve.|Chúng tôi ăn trưa lúc mười hai giờ.
+dinner|dt|ˈdɪnər|bữa tối|i ngắn, có r cuối|DIN·ner|Dinner is ready.|Bữa tối xong rồi.
+cook|đt|kʊk|nấu ăn|ʊ ngắn, không kéo dài||My father cooks on Sunday.|Bố tôi nấu ăn vào Chủ nhật.
+clean|đt|kliːn|dọn dẹp|đọc liền cl||I clean my room every week.|Tuần nào tôi cũng dọn phòng.
+sleep|đt|sliːp|ngủ|iː dài, khác slip||I sleep seven hours a night.|Mỗi đêm tôi ngủ bảy tiếng.
+weekend|dt|ˈwiːkend|cuối tuần|đọc đủ nd|WEEK·end|What do you do on the weekend?|Cuối tuần bạn làm gì?
+laundry|dt|ˈlɔːndri|việc giặt đồ|đi với do, không đi với make|LAUN·dry|I do my laundry at night.|Tôi giặt đồ vào buổi tối.
+busy|tt|ˈbɪzi|bận|u đọc là ɪ|BUS·y|I'm busy this week.|Tuần này tôi bận.`,
 gram:`S + always/usually/sometimes/never + V|Khi nói mức độ thường xuyên. Trạng từ đứng trước động từ thường.|I usually wake up at six.|Tôi thường dậy lúc 6 giờ.
 S + to be + trạng từ|Với to be thì trạng từ đứng sau.|She is never late.|Cô ấy không bao giờ trễ.
 at + giờ; on + ngày; in + buổi, tháng, năm|Khi nói thời gian. Riêng ban đêm nói at night.|at 7:30, on Monday, in May|lúc 7:30, vào thứ Hai, vào tháng Năm`,
@@ -123,7 +153,17 @@ water|dt|ˈwɔːtər|nước|t nhẹ gần như d|WA·ter|Can I have some water?
 menu|dt|ˈmenjuː|thực đơn|nhấn âm đầu|MEN·u|Could I see the menu, please?|Cho tôi xem thực đơn được không?
 check|dt|tʃek|hóa đơn ở nhà hàng|người Anh dùng bill||Can we have the check, please?|Cho chúng tôi thanh toán.
 hungry|tt|ˈhʌŋɡri|đói|khác angry là tức giận|HUN·gry|I'm hungry. Let's eat.|Tôi đói rồi. Đi ăn thôi.
-delicious|tt|dɪˈlɪʃəs|ngon|nhấn âm hai|de·LI·cious|This soup is delicious.|Món canh này ngon quá.`,
+delicious|tt|dɪˈlɪʃəs|ngon|nhấn âm hai|de·LI·cious|This soup is delicious.|Món canh này ngon quá.
+bread|dt|bred|bánh mì|ea đọc là e||I eat bread for breakfast.|Tôi ăn bánh mì buổi sáng.
+egg|dt|eɡ|trứng|giữ ɡ cuối||I'd like two eggs.|Cho tôi hai quả trứng.
+fish|dt|fɪʃ|cá|kết thúc bằng ʃ||This fish is fresh.|Con cá này tươi.
+noodles|dt|ˈnuːdlz|mì, bún|thường dùng số nhiều|NOO·dles|These noodles are too hot.|Mì này nóng quá.
+soup|dt|suːp|canh, súp|ou đọc là uː||Would you like some soup?|Bạn ăn chút canh không?
+coffee|dt|ˈkɔːfi|cà phê|nhấn âm đầu|COF·fee|I drink coffee without sugar.|Tôi uống cà phê không đường.
+order|đt|ˈɔːrdər|gọi món|hai âm r đều đọc|OR·der|Can I order now?|Tôi gọi món bây giờ được không?
+spicy|tt|ˈspaɪsi|cay|không chèn ơ giữa s và p|SPIC·y|Is this dish spicy?|Món này có cay không?
+sweet|tt|swiːt|ngọt|đọc liền sw||This tea is too sweet.|Trà này ngọt quá.
+thirsty|tt|ˈθɜːrsti|khát|th không rung|THIRST·y|I'm thirsty after the game.|Tôi khát sau trận đấu.`,
 gram:`a/an + danh từ đếm được số ít|Khi nói một cái, một quả.|an apple, a banana|một quả táo, một quả chuối
 danh từ không đếm được|Rice, water, beef, bread không thêm s và không dùng a, an.|I eat rice.|Tôi ăn cơm.
 some|Trong câu khẳng định, và khi mời hoặc xin lịch sự.|Would you like some water?|Bạn uống nước không?
@@ -160,7 +200,17 @@ receipt|dt|rɪˈsiːt|biên lai|p câm|re·CEIPT|Here is your receipt.|Biên lai
 try on|đt|traɪ ˈɑːn|mặc thử|nhấn vào on|try·ON|Can I try on this jacket?|Tôi mặc thử áo khoác này được không?
 cheap|tt|tʃiːp|rẻ|iː dài, khác chip||This shirt is very cheap.|Cái áo này rất rẻ.
 expensive|tt|ɪkˈspensɪv|đắt|nhấn âm hai|ex·PEN·sive|That phone is too expensive.|Điện thoại đó đắt quá.
-better|tt|ˈbetər|tốt hơn|t nhẹ gần như d|BET·ter|This one is better.|Cái này tốt hơn.`,
+better|tt|ˈbetər|tốt hơn|t nhẹ gần như d|BET·ter|This one is better.|Cái này tốt hơn.
+store|dt|stɔːr|cửa hàng|người Anh hay dùng shop||The store opens at nine.|Cửa hàng mở cửa lúc chín giờ.
+clothes|dt|kloʊz|quần áo|chỉ 1 âm tiết, đọc giống close (đóng)||I need some new clothes.|Tôi cần ít quần áo mới.
+shirt|dt|ʃɜːrt|áo sơ mi|cong lưỡi ở r, giữ t cuối||This shirt looks good on you.|Bạn mặc áo này đẹp đấy.
+shoes|dt|ʃuːz|giày|kết thúc bằng z||These shoes are too small.|Đôi giày này nhỏ quá.
+market|dt|ˈmɑːrkɪt|chợ|có r ở giữa|MAR·ket|The night market is very busy.|Chợ đêm rất đông.
+customer|dt|ˈkʌstəmər|khách hàng|nhấn âm đầu|CUS·tom·er|The customer is waiting.|Khách hàng đang đợi.
+buy|đt|baɪ|mua|quá khứ là bought||I want to buy a new phone.|Tôi muốn mua điện thoại mới.
+sell|đt|sel|bán|quá khứ là sold||They sell fruit here.|Ở đây họ bán trái cây.
+pay|đt|peɪ|trả tiền|quá khứ là paid||Where do I pay?|Tôi trả tiền ở đâu?
+return|đt|rɪˈtɜːrn|trả lại hàng|nhấn âm hai|re·TURN|Can I return this shirt?|Tôi trả lại áo này được không?`,
 gram:`How much + danh từ không đếm được; How much is...?|Khi hỏi lượng hoặc hỏi giá tiền.|How much is this shirt?|Áo này bao nhiêu tiền?
 How many + danh từ số nhiều|Khi hỏi số lượng thứ đếm được.|How many shirts do you want?|Bạn muốn mấy cái áo?
 tính từ ngắn + er + than|Khi so sánh hai thứ, tính từ một âm tiết.|This bag is cheaper than that one.|Túi này rẻ hơn túi kia.
@@ -198,7 +248,17 @@ question|dt|ˈkwestʃən|câu hỏi|ti đọc là tʃ|QUES·tion|Can I ask a que
 schedule|dt|ˈskedʒuːl|thời khóa biểu|giọng Mỹ bắt đầu bằng sk|SCHED·ule|Check your class schedule.|Hãy xem thời khóa biểu.
 library|dt|ˈlaɪbreri|thư viện|đọc đủ hai âm r|LI·brar·y|You must be quiet in the library.|Phải giữ im lặng trong thư viện.
 dormitory|dt|ˈdɔːrmətɔːri|ký túc xá|nói ngắn là dorm|DOR·mi·tor·y|I live in the school dormitory.|Tôi ở ký túc xá của trường.
-pass|đt|pæs|đỗ, vượt qua|giữ s cuối||I hope I pass the exam.|Tôi mong mình thi đỗ.`,
+pass|đt|pæs|đỗ, vượt qua|giữ s cuối||I hope I pass the exam.|Tôi mong mình thi đỗ.
+book|dt|bʊk|sách|ʊ ngắn, giữ k cuối||Open your book, please.|Hãy mở sách ra.
+notebook|dt|ˈnoʊtbʊk|vở ghi|nhấn âm đầu|NOTE·book|I write new words in my notebook.|Tôi ghi từ mới vào vở.
+pen|dt|pen|bút mực|e ngắn, khác pan||Can I use your pen?|Tôi dùng bút của bạn được không?
+classmate|dt|ˈklæsmeɪt|bạn cùng lớp|giữ t cuối|CLASS·mate|My classmates are very funny.|Các bạn cùng lớp tôi rất vui tính.
+answer|dt|ˈænsər|câu trả lời|chữ w câm|AN·swer|I don't know the answer.|Tôi không biết câu trả lời.
+learn|đt|lɜːrn|học được|cong lưỡi ở r||I learn ten words a day.|Mỗi ngày tôi học mười từ.
+read|đt|riːd|đọc|quá khứ viết giống nhưng đọc là red||I read before bed.|Tôi đọc sách trước khi ngủ.
+write|đt|raɪt|viết|chữ w câm||Please write your name here.|Hãy viết tên bạn vào đây.
+easy|tt|ˈiːzi|dễ|s đọc là z|EAS·y|The first question is easy.|Câu hỏi đầu tiên dễ.
+difficult|tt|ˈdɪfɪkəlt|khó|đọc đủ lt|DIF·fi·cult|Chinese writing is difficult.|Viết chữ Hán khó.`,
 gram:`can + V|Khi nói khả năng hoặc xin phép.|Can I ask a question?|Em hỏi được không ạ?
 must + V|Khi bắt buộc, giọng mạnh hoặc trong nội quy.|You must be quiet.|Bạn phải giữ im lặng.
 have to/has to + V|Khi phải làm vì quy định hay hoàn cảnh. Dùng nhiều khi nói chuyện.|She has to study tonight.|Tối nay cô ấy phải học.
@@ -235,7 +295,17 @@ overtime|dt|ˈoʊvərtaɪm|giờ làm thêm|nhấn âm đầu|O·ver·time|We ar
 salary|dt|ˈsæləri|lương|nhấn âm đầu|SAL·a·ry|The salary is good.|Lương khá tốt.
 safety|dt|ˈseɪfti|an toàn|2 âm tiết|SAFE·ty|Safety comes first.|An toàn là trên hết.
 interview|dt|ˈɪntərvjuː|phỏng vấn|nhấn âm đầu|IN·ter·view|I have a job interview tomorrow.|Mai tôi có buổi phỏng vấn.
-experience|dt|ɪkˈspɪriəns|kinh nghiệm|nhấn âm hai|ex·PE·ri·ence|Do you have any work experience?|Bạn có kinh nghiệm làm việc không?`,
+experience|dt|ɪkˈspɪriəns|kinh nghiệm|nhấn âm hai|ex·PE·ri·ence|Do you have any work experience?|Bạn có kinh nghiệm làm việc không?
+office|dt|ˈɔːfɪs|văn phòng|nhấn âm đầu|OF·fice|The office is on the third floor.|Văn phòng ở tầng ba.
+boss|dt|bɔːs|sếp|giữ s cuối||My boss is kind.|Sếp tôi tốt bụng.
+team|dt|tiːm|đội, nhóm|iː dài||Our team has six people.|Nhóm của chúng tôi có sáu người.
+meeting|dt|ˈmiːtɪŋ|cuộc họp|t nhẹ gần như d|MEET·ing|The meeting starts at ten.|Cuộc họp bắt đầu lúc mười giờ.
+break|dt|breɪk|giờ nghỉ giải lao|ea đọc là eɪ||Let's take a break.|Nghỉ giải lao thôi.
+uniform|dt|ˈjuːnɪfɔːrm|đồng phục|bắt đầu bằng ju|U·ni·form|We wear a uniform at work.|Chúng tôi mặc đồng phục khi làm việc.
+gloves|dt|ɡlʌvz|găng tay|kết thúc bằng vz||Wear your gloves, please.|Hãy đeo găng tay vào.
+engineer|dt|ˌendʒɪˈnɪr|kỹ sư|nhấn âm cuối|en·gi·NEER|The engineer is checking line two.|Kỹ sư đang kiểm tra dây chuyền hai.
+fix|đt|fɪks|sửa chữa|x đọc là ks||Can you fix this machine?|Bạn sửa được máy này không?
+careful|tt|ˈkerfl|cẩn thận|nhấn âm đầu|CARE·ful|Be careful. It's hot.|Cẩn thận. Nóng đấy.`,
 gram:`S + am/is/are + V-ing|Khi việc đang diễn ra lúc nói, hoặc tạm thời dạo này.|I am checking the machine.|Tôi đang kiểm tra máy.
 S + am/is/are + not + V-ing|Khi nói hiện không làm việc đó.|He isn't working today.|Hôm nay anh ấy không làm.
 What + am/is/are + S + V-ing?|Khi hỏi ai đang làm gì.|What are you doing?|Bạn đang làm gì?
@@ -271,7 +341,17 @@ hotel|dt|hoʊˈtel|khách sạn|nhấn âm hai|ho·TEL|The hotel was near the be
 train station|dt|ˈtreɪn steɪʃn|ga tàu|nhấn vào train|TRAIN·sta·tion|Where is the train station?|Ga tàu ở đâu?
 beach|dt|biːtʃ|bãi biển|iː phải kéo dài||We walked on the beach.|Chúng tôi đi dạo trên bãi biển.
 map|dt|mæp|bản đồ|æ mở rộng||I looked at the map.|Tôi đã xem bản đồ.
-visit|đt|ˈvɪzɪt|thăm|s đọc là z|VIS·it|They visited Tainan last week.|Tuần trước họ thăm Đài Nam.`,
+visit|đt|ˈvɪzɪt|thăm|s đọc là z|VIS·it|They visited Tainan last week.|Tuần trước họ thăm Đài Nam.
+airport|dt|ˈerpɔːrt|sân bay|hai âm r đều đọc|AIR·port|How do I get to the airport?|Tôi đến sân bay bằng cách nào?
+plane|dt|pleɪn|máy bay|đọc liền pl||The plane leaves at noon.|Máy bay cất cánh lúc giữa trưa.
+bus stop|dt|ˈbʌs stɑːp|trạm xe buýt|nhấn vào bus|BUS·stop|The bus stop is over there.|Trạm xe buýt ở đằng kia.
+taxi|dt|ˈtæksi|xe taxi|x đọc là ks|TAX·i|We took a taxi to the hotel.|Chúng tôi đi taxi về khách sạn.
+room|dt|ruːm|phòng|uː dài, ngậm môi ở m||I'd like a room for two nights.|Tôi muốn đặt phòng hai đêm.
+mountain|dt|ˈmaʊntn|núi|âm cuối đọc rất nhẹ|MOUN·tain|The mountain was beautiful.|Ngọn núi rất đẹp.
+photo|dt|ˈfoʊtoʊ|ảnh chụp|t nhẹ gần như d|PHO·to|Can you take a photo for us?|Bạn chụp ảnh giúp chúng tôi được không?
+travel|đt|ˈtrævl|đi du lịch|nhấn âm đầu|TRAV·el|I want to travel to Japan.|Tôi muốn đi du lịch Nhật Bản.
+arrive|đt|əˈraɪv|đến nơi|nhấn âm hai|ar·RIVE|We arrived late at night.|Chúng tôi đến nơi lúc đêm muộn.
+far|tt|fɑːr|xa|có r ở cuối||Is it far from here?|Chỗ đó có xa đây không?`,
 gram:`S + V-ed|Khi việc đã xong trong quá khứ, thường có yesterday, last week, ago.|We visited Tainan last week.|Tuần trước chúng tôi thăm Đài Nam.
 Động từ bất quy tắc|Phải thuộc: go went, take took, see saw, buy bought, eat ate, have had.|I went to Taipei.|Tôi đã đi Đài Bắc.
 was/were|To be ở quá khứ: I, he, she, it was; you, we, they were.|The hotel was clean.|Khách sạn sạch.
@@ -307,7 +387,17 @@ doctor|dt|ˈdɑːktər|bác sĩ|o đọc là ɑː|DOC·tor|You should see a doct
 hospital|dt|ˈhɑːspɪtl|bệnh viện|nhấn âm đầu|HOS·pi·tal|The hospital is near my school.|Bệnh viện ở gần trường tôi.
 rest|dt|rest|sự nghỉ ngơi|đọc đủ st||You need some rest.|Bạn cần nghỉ ngơi.
 healthy|tt|ˈhelθi|khỏe mạnh|lưỡi giữa răng ở th|HEALTH·y|Vegetables keep you healthy.|Rau giúp bạn khỏe mạnh.
-tired|tt|ˈtaɪərd|mệt|có rd ở cuối||I'm tired after work.|Tôi mệt sau giờ làm.`,
+tired|tt|ˈtaɪərd|mệt|có rd ở cuối||I'm tired after work.|Tôi mệt sau giờ làm.
+stomachache|dt|ˈstʌməkeɪk|đau bụng|hai chữ ch đều đọc là k|STOM·ach·ache|I have a stomachache.|Tôi bị đau bụng.
+toothache|dt|ˈtuːθeɪk|đau răng|th không rung|TOOTH·ache|He has a bad toothache.|Anh ấy đau răng nặng.
+cold|dt|koʊld|cảm lạnh|đọc đủ ld||I have a cold.|Tôi bị cảm lạnh.
+nurse|dt|nɜːrs|y tá|cong lưỡi ở r||The nurse was very kind.|Cô y tá rất tốt bụng.
+pharmacy|dt|ˈfɑːrməsi|nhà thuốc|ph đọc là f|PHAR·ma·cy|Is there a pharmacy near here?|Gần đây có nhà thuốc không?
+appointment|dt|əˈpɔɪntmənt|lịch hẹn|nhấn âm hai|ap·POINT·ment|I have an appointment at three.|Tôi có lịch hẹn lúc ba giờ.
+weight|dt|weɪt|cân nặng|gh câm, đọc giống wait||I want to lose some weight.|Tôi muốn giảm cân một chút.
+hurt|đt|hɜːrt|đau, làm đau|quá khứ vẫn là hurt||My back hurts today.|Hôm nay lưng tôi đau.
+exercise|đt|ˈeksərsaɪz|tập thể dục|s cuối đọc là z|EX·er·cise|You should exercise every day.|Bạn nên tập thể dục mỗi ngày.
+sick|tt|sɪk|ốm, bệnh|i ngắn, giữ k cuối||She is sick today.|Hôm nay cô ấy ốm.`,
 gram:`S + should + V|Khi khuyên ai nên làm gì.|You should see a doctor.|Bạn nên đi khám.
 S + shouldn't + V|Khi khuyên không nên làm.|You shouldn't stay up late.|Bạn không nên thức khuya.
 Should + S + V?|Khi hỏi xin lời khuyên.|Should I take this medicine?|Tôi có nên uống thuốc này không?
@@ -343,7 +433,17 @@ graduate|đt|ˈɡrædʒueɪt|tốt nghiệp|d đọc là dʒ|GRAD·u·ate|She wi
 decide|đt|dɪˈsaɪd|quyết định|nhấn âm hai|de·CIDE|I can't decide now.|Bây giờ tôi chưa quyết định được.
 hope|đt|hoʊp|hy vọng|giữ p cuối||I hope you like it.|Tôi mong bạn thích nó.
 save money|đt|seɪv ˈmʌni|tiết kiệm tiền|o đọc là ʌ|save·MON·ey|I'm going to save money.|Tôi sẽ tiết kiệm tiền.
-probably|trt|ˈprɑːbəbli|có lẽ|nhấn âm đầu|PROB·a·bly|It will probably rain tomorrow.|Ngày mai có lẽ trời mưa.`,
+probably|trt|ˈprɑːbəbli|có lẽ|nhấn âm đầu|PROB·a·bly|It will probably rain tomorrow.|Ngày mai có lẽ trời mưa.
+career|dt|kəˈrɪr|sự nghiệp|nhấn âm hai|ca·REER|He wants a career in design.|Anh ấy muốn theo nghề thiết kế.
+success|dt|səkˈses|thành công|cc đọc là ks|suc·CESS|Hard work brings success.|Chăm chỉ mang lại thành công.
+apply|đt|əˈplaɪ|nộp đơn|nhấn âm hai|ap·PLY|I'm going to apply for this job.|Tôi sẽ nộp đơn xin việc này.
+become|đt|bɪˈkʌm|trở thành|nhấn âm hai|be·COME|She wants to become a teacher.|Cô ấy muốn trở thành giáo viên.
+improve|đt|ɪmˈpruːv|cải thiện|nhấn âm hai|im·PROVE|I want to improve my English.|Tôi muốn cải thiện tiếng Anh.
+move|đt|muːv|chuyển nhà|o đọc là uː||We're going to move next month.|Tháng sau chúng tôi sẽ chuyển nhà.
+choose|đt|tʃuːz|lựa chọn|quá khứ là chose||It's hard to choose.|Thật khó chọn.
+tomorrow|trt|təˈmɑːroʊ|ngày mai|nhấn âm hai|to·MOR·row|I'll call you tomorrow.|Ngày mai tôi sẽ gọi cho bạn.
+soon|trt|suːn|sớm thôi|uː dài||See you soon.|Hẹn sớm gặp lại.
+possible|tt|ˈpɑːsəbl|có thể xảy ra|nhấn âm đầu|POS·si·ble|Anything is possible.|Mọi điều đều có thể.`,
 gram:`be going to + V|Khi đã có kế hoạch từ trước, hoặc thấy dấu hiệu rõ sắp xảy ra.|I'm going to study design.|Tôi sẽ học thiết kế.
 will + V|Khi vừa quyết định lúc nói, khi hứa, hoặc đoán theo ý kiến.|I'll help you.|Để tôi giúp bạn.
 won't + V|Phủ định của will.|I won't forget.|Tôi sẽ không quên.
